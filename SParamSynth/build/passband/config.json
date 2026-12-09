@@ -1,0 +1,36 @@
+{
+  "samples": 40,
+  "seed": 2026,
+  "frequency": {
+    "start": 1,
+    "stop": 12,
+    "points": 121,
+    "unit": "GHz"
+  },
+  "parameters": {
+    "S11": {
+      "min_db": -30,
+      "max_db": -8,
+      "profile": "notch",
+      "noise_db": 0.4
+    },
+    "S21": {
+      "min_db": -35,
+      "max_db": -1,
+      "profile": "peak",
+      "noise_db": 0.5
+    },
+    "S12": {
+      "min_db": -35,
+      "max_db": -1,
+      "profile": "peak",
+      "noise_db": 0.5
+    },
+    "S22": {
+      "min_db": -30,
+      "max_db": -8,
+      "profile": "notch",
+      "noise_db": 0.4
+    }
+  }
+}
